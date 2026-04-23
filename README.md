@@ -12,3 +12,6 @@
 9. append parent child relationship and sgnal strenght in the dictionary
 
 example image:
+![example image](otas-tree-status_5.png)
+
+The image has to be clear, no screenshot or other.
